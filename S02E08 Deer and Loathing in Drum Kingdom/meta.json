@@ -1,0 +1,48 @@
+{
+  "title": "S2E8 - Deer and Loathing in Drum Kingdom",
+  "description": "S2:E8 — Kelompok Topi Jerami ikut mendukung perjuangan penduduk Pulau Drum ketika Raja Wapol dan tentara monsternya datang lagi untuk merebut kembali takhta.",
+  "tags": [
+    "Season 2",
+    "S2:E8"
+  ],
+  "sourceFile": "S02E008_DEER AND LOATHING IN DRUM KINGDOM.mp4",
+  "segmentTime": 3,
+  "subtitles": [
+    {
+      "id": "indonesia",
+      "lang": "id",
+      "label": "Indonesia",
+      "file": "subs/indonesia.vtt",
+      "sourceFile": "internal#s:1 (mov_text)",
+      "cues": 639,
+      "default": true
+    },
+    {
+      "id": "english",
+      "lang": "en",
+      "label": "English",
+      "file": "subs/english.vtt",
+      "sourceFile": "internal#s:0 (mov_text)",
+      "cues": 729,
+      "default": false
+    }
+  ],
+  "posterSource": "netflix:S2E8",
+  "createdAt": "2026-01-01T11:45:00Z",
+  "audioTracks": [
+    {
+      "id": "audio_id",
+      "lang": "id",
+      "label": "Indonesia",
+      "default": true,
+      "uri": "audio_id/index.m3u8"
+    },
+    {
+      "id": "audio_en",
+      "lang": "en",
+      "label": "English",
+      "default": false,
+      "uri": "audio_en/index.m3u8"
+    }
+  ]
+}
